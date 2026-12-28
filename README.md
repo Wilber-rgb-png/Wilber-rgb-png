@@ -28,8 +28,8 @@
 ## 🛠️ Technical Expertise
 
 ### Software Development & Design
-**Frontend:** HTML5, CSS3, JavaScript
-**UI/UX:** Design Systems, Wireframing, figma
+**Frontend:**vue.js, HTML5, CSS3, JavaScript
+**UI/UX:** Design Systems, Wireframing. 
 **Mobile:** Application Development & System Analysis 
 ### Data & Infrastructure:
 **Databases:** SQL (MySQL, PostgreSQL) 
